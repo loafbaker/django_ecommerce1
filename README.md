@@ -9,7 +9,7 @@ Run in django 5.2 and sqlite3
 
 ### Current version
 
-- Upgrade to Django 5.2.9 and Python 3.10
+- Upgrade to Django 5.2 and Python 3.10
 - Upgrade to the latest version of stripe
 - Migrate database file to adapt modern Django framework
 - Improve supporting documents
@@ -100,6 +100,12 @@ python manage.py runserver
 Press `Ctrl + C` to exit
 
 Run `deactivate` to leave the virtual environment
+
+## Benchmark
+
+```bash
+python manage.py test
+```
 
 
 ## Deprecated versions
