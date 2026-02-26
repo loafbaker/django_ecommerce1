@@ -16,6 +16,7 @@ Run in django 5.2 and sqlite3
 - Add a `.gitignore` file
 - Optimize the URL patterns
 - Restructure templates
+- Add Github workflows for unit test
 
 ## Installation
 
